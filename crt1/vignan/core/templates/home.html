@@ -1,0 +1,15 @@
+{% load static %}
+<html>
+    <head>
+        <title>My Django App</title>
+        <link rel="stylesheet" href="{% static 'style.css' %}">
+    </head>
+    <body>
+        <h1>Student List</h1>
+        <ul>
+            {% for student in students %}
+                <li>{{ student.name }} - {{ student.roll_number }} - {{ student.department }} - {{ student.age }}</li>
+            {% endfor %}
+        </ul>
+    </body>
+</html>
